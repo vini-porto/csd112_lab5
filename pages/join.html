@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="../images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Join us</title>
+</head>
+<body>
+    <header>
+        <!-- Navegation Links -->
+        <nav>
+            <div id="logo">
+                <a href="../index.html"><img src="/images/rebel_alliance_logo.png" alt="Rebel Alliance Logo"></a>
+            </div>
+            <!-- Unordered list -->
+            <div class="nav_menu">
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="/pages/characters.html">Characters</a></li>
+                    <li><a href="/pages/planets.html">Planets</a></li>
+                    <li><a href="/pages/starships.html">Starships</a></li>
+                    <li><a href="/pages/join.html">Join Us</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <div class="outside-card">
+        <div class="inside-card">
+            <main>
+                <form action="https://httpbin.org/post" method="post">
+                <fieldset>
+                    <legend>New Member Registration</legend>
+                    <!-- Username -->
+                    <fieldset>
+                        <label for="fname">First Name</label>
+                        <input type="text" id="fname" name="fname">
+                    </fieldset>
+                    <!-- Password -->
+                    <fieldset>
+                        <label for="u_password">Your Password</label>
+                        <input type="password" id="u_password" name="u_password">
+                    </fieldset>
+                    <!-- Birthday -->
+                    <fieldset>
+                        <label for="birth_d">Your birth date</label>
+                        <input type="date" id="birth_d" name="birth_d">
+                    </fieldset>
+                    <!-- Team Color -->
+                    <fieldset>
+                        <label for="t_color">Select Color</label>
+                        <input type="color" id="t_color" name="t_color">
+                    </fieldset>
+                    <!-- Membership Level -->
+                    <fieldset>
+                        <label for="m_level">Membership Level</label>
+                        <select name="m_level" id="m_level">
+                            <option value="free">Free</option>
+                            <option value="silver">Silver</option>
+                            <option value="gold">Gold</option>
+                        </select>
+                    </fieldset>
+                    <!-- Contact Method -->
+                    <fieldset>
+                        <label for="email_c">Email</label>
+                        <input type="radio" id="email_c" name="contact" value="Email">
+                        <label for="phone_c">Phone</label>
+                        <input type="radio" id="phone_c" name="contact" value="Phone">
+                    </fieldset>
+                    <!-- Short Essay-->
+                    <fieldset>
+                        <label for="text_a">Short essay</label>
+                        <textarea name="text_a" id="text_a"></textarea>
+                    </fieldset>
+                    <button id="join-btn" type="submit">Join the club</button>
+                </fieldset>
+                </form>
+            </main>
+        </div>
+    </div>
+
+    <footer>
+        <!-- Copyright simbol-->
+        <p>&copy; 2026 Vinícius Porto Silva</p>
+        <p>
+            <a href="https://www.starwars.com/"target="_blank">
+            Visit Official Site
+            </a>
+        </p>
+    </footer>
+</body>
+</html>
